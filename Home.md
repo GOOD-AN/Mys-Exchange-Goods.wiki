@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/GOOD-AN/Mys-Exchange-Goods/main/images/logo.png)
+
 > #### 一个用于兑换米游社商品的项目
 
 ## 开始
