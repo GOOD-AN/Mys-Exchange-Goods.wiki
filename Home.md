@@ -2,14 +2,14 @@
 
 ## 开始
 
-* [运行方法](../运行方法)
-    * [直接运行](../运行方法#直接运行)
-    * [源码运行](../运行方法#源码运行)
-* [配置文件说明](../配置文件说明)
+* [运行方法](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/运行方法)
+    * [直接运行](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/运行方法#直接运行)
+    * [源码运行](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/运行方法#源码运行)
+* [配置文件说明](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/配置文件说明)
 
 ## 交流
 
-* [FAQ](../FAQ) 在提出问题前，可以先来这里看看是否有遇到问题的解决方案。
+* [FAQ](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/FAQ) 在提出问题前，可以先来这里看看是否有遇到问题的解决方案。
 * [提交issue](https://github.com/GOOD-AN/Mys-Exchange-Goods/issues/new) 如果你发现一个错误或有一个功能请求。
 * [打开pull请求](https://github.com/GOOD-AN/Mys-Exchange-Goods/compare) 当你准备作出贡献时。在此之前，我们鼓励你打开一个问题来讨论。
 
