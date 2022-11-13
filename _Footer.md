@@ -1,1 +1,1 @@
-[使用](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/运行方法) - [配置](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/配置文件说明) - [FAQ](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/FAQ)
+[Home](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki) - [使用](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/运行方法) - [配置](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/配置文件说明) - [FAQ](https://github.com/GOOD-AN/Mys-Exchange-Goods/wiki/FAQ)
