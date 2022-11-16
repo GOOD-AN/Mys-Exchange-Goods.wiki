@@ -17,4 +17,4 @@
 
 ## 信息
 
-* [更新日志](https://github.com/GOOD-AN/Mys-Exchange-Goods/blob/main/doc/CHANGELOG.md)
+* [更新日志](https://github.com/GOOD-AN/Mys-Exchange-Goods/blob/main/docs/CHANGELOG.md)
