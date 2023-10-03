@@ -1,6 +1,6 @@
 ![](https://github.com/GOOD-AN/Mys-Exchange-Goods/blob/main/data/images/logo.png)
 
-> #### 一个用于兑换米游社商品的项目
+> 一个用于兑换米游社商品的项目
 
 ## 开始
 
